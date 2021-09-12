@@ -14,14 +14,16 @@ Here's the flow:
 1. You visit a website.
 2. As soon as that website starts saying "hey, here's a bunch of files I want/need to create on your hard drive, a CookieBag is created to accept all those files.
 3. The CookieBag accepts any/all files, but only allows them to be used for that particular session with that particular domain.
-[4. Perhaps the CookieBag can be programmed to identify and kill any/all malicious code it finds among these files.]
+[Perhaps the CookieBag can be programmed to identify and kill any/all malicious code it finds among these files.]
 5. Once you're done with the website and wish to move on to greener pastures, the CookieBag puts on its shades, says "peace out homeslice" in its most gangsta voice, cranks up the Chronic melodies, throws up the deuces, and shreds itself - along with all the files that domain stored there (unless it has been told not to).
 6. Rinse and repeat. Automatically. Sweetness.
+
+What CookieBag isn't: it is NOT, and will not, ever be used to collect, store, sell, trade, or otherwise have anything to do with, ANY information from the end user to anybody else or any business. The whole point of CookieBag is to give people their GD privacy back, not trade a bunch of scumbag businesses that are just trying to profit off of their info for another scumbag business that's just trying to profit off of their info. We want to be able to trust businesses, but we know we can't. That's why I want this to be open source.
 
 Now for the fun part - coding.
 
 Which I don't know how to do.
 
-That's why you're here.
+That'ssssssssssssss why you're here.
 
 So... code away!
